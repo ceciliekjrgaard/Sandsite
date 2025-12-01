@@ -1,0 +1,116 @@
+.header-inner {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr; /* left | big center | right */
+  align-items: center;
+  gap: var(--gap);
+  max-width: 1100px;
+  margin: 0 auto;
+  font-family: var(--font-main);
+  color: var(--text-color);
+}
+
+@media (max-width: 800px) {
+  .header-inner {
+    grid-template-columns: 1fr; /* stack blocks */
+  }
+  .header-left,
+  .header-center,
+  .header-right {
+    text-align: center;
+  }
+}
+.grid-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.text-side {
+  display: grid;
+  grid-template-rows: repeat(3, 1fr); /* 3 bokse oven på hinanden */
+  gap: 10px;
+}
+.grid-billeder {
+  display: flex;
+  gap: 2em;
+  border-radius: 12px;
+}
+
+.billede1 {
+  flex: 1;
+  min-width: 300px;
+  border-radius: 12px;
+}
+.billede2 img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.billede1,
+.billede2 {
+  flex: 1;
+  min-width: 300px;
+}
+
+.billede3 img,
+.billede4 img {
+  flex: 1;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  border-radius: 12px;
+  width: 100%;
+}
+.grid-højre {
+  display: flex;
+  flex: 2;
+  flex-direction: column;
+  gap: 1.5rem;
+  border-radius: 12px;
+}
+.grid-nederst {
+  display: flex;
+  gap: 2rem;
+}
+/*
+.item1 {
+  grid-row: 1 / span 2;
+  grid-column: 1;
+  background-color: #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.item2 {
+  grid-row: 2;
+  grid-column: 2 / span 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.item3 {
+  grid-row: 2;
+  grid-column: 2;
+  background-color: #aaa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.item4 {
+  grid-row: 2;
+  grid-column: 3;
+  background-color: #999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.img2 {
+  height: 20%;
+  width: 20%;
+}
+*/

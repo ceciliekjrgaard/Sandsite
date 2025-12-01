@@ -1,0 +1,224 @@
+@import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Gilda+Display&display=swap");
+:root {
+  --header-bg: #cdabab; /* muted pink */
+  --text-color: #1f1f1f;
+  --accent-bg: #cec5c5; /* white center block */
+  --cta-bg: #fae3e3; /* grey right block */
+  --radius: 8px;
+  --gap: 16px;
+  --pad: 16px;
+  --font-main: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+}
+.site-header {
+  background: var(--header-bg);
+  padding: 15px;
+  border: 2px solid rgba(31, 31, 31, 0.15);
+  margin: 1em;
+}
+/* Left block */
+.header-left {
+  background: transparent; /* matches the reference (just text in a box) */
+  background-color: #fae3e3;
+  border: 2px solid rgba(31, 31, 31, 0.15); /* subtle frame */
+  padding: var(--pad);
+  border-radius: var(--radius);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  font-weight: 600;
+  text-align: left;
+  font-family: Gilda Display;
+  text-align: center;
+}
+
+/* Center block */
+.header-center {
+  background: var(--accent-bg);
+  padding: calc(var(--pad) * 1.2);
+  border-radius: var(--radius);
+  border: 2px solid rgba(31, 31, 31, 0.15);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: 800;
+  font-size: clamp(1.4rem, 3.5vw, 2.4rem);
+  text-align: center;
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.05);
+  font-family: Bodoni Moda;
+}
+
+/* Right block (CTA) */
+.header-right {
+  display: inline-block;
+  background: var(--cta-bg);
+  padding: var(--pad);
+  border-radius: var(--radius);
+  border: 2px solid rgba(31, 31, 31, 0.15);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  color: var(--text-color);
+  transition: transform 140ms ease, box-shadow 140ms ease;
+  font-family: Gilda Display;
+}
+.h2 {
+  background: var(--accent-bg);
+  border-radius: var(--radius);
+  border: 2px solid rgba(31, 31, 31, 0.15);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: 800;
+  font-size: 40px;
+  text-align: center;
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.05);
+  font-family: Gilda Display;
+  padding: 15px;
+  border: 2px solid rgba(31, 31, 31, 0.15);
+  margin: 1em;
+}
+.header-right:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  background-color: var(--accent-bg);
+}
+image {
+  width: 100%;
+  border-radius: 12px;
+}
+.hero {
+  position: relative;
+  height: 80vh;
+  background-image: url(/IMG_1756.webp); /* Udskift med dit billede */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #cdabab;
+  font-family: sans-serif;
+  margin: 1em;
+}
+
+.hero-overlay {
+  background-color: rgba(0, 0, 0, 0.4);
+  padding: 40px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.hero-overlay h1 {
+  font-size: 4.5rem;
+  margin-bottom: 1rem;
+  font-family: Bodoni Moda;
+}
+
+.hero-overlay p {
+  font-size: 2.5rem;
+  font-family: Gilda Display;
+  padding: 1em;
+  margin: 1em;
+  align-items: center;
+  justify-content: center;
+}
+.text-box1 {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 1px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: gilda display;
+  font-size: 1.8rem;
+  margin: 1.5em;
+  padding: 1.5em;
+  line-height: 1em;
+}
+.text-box2 {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: gilda display;
+  font-size: 1.2rem;
+  margin: 1.5em;
+  padding: 1.5em;
+  line-height: 1em;
+}
+.text-box3 {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: gilda display;
+  font-size: 1.2rem;
+  margin: 1.5em;
+  padding: 1.5em;
+  line-height: 1em;
+}
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: #f5f5f5;
+}
+.image-side img {
+  width: 100%;
+  height: 100%;
+  margin: 1em;
+  border-radius: 12px;
+}
+
+.site-footer {
+  display: grid;
+  grid-template-columns: 1fr 2fr 2fr;
+  align-items: center;
+  gap: 20px;
+  background-color: var(--cta-bg);
+  padding: 30px 40px;
+  font-family: gilda display;
+  color: var(--text-color);
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+/* Venstre */
+.footer-left {
+  background-color: var(--accent-bg);
+  padding: 10px;
+  border-radius: 4px;
+  text-align: center;
+  border: 2px solid rgba(31, 31, 31, 0.15);
+}
+
+/* Center */
+.footer-center {
+  text-align: center;
+  font-size: 1rem;
+}
+
+/* Højre: sociale links */
+.footer-right {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.social-link {
+  background-color: var(--header-bg);
+  color: var(--text-color);
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  transition: background-color 0.2s ease;
+  border: 2px solid rgba(31, 31, 31, 0.15);
+}
+
+.social-link:hover {
+  background-color: var(--accent-bg);
+}
